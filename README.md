@@ -1,2 +1,19 @@
 # picoCTF-by-Aby
-All my picoCTFs
+
+Welcome to my collection of PicoCTF walkthroughs! 
+
+I'm a cybersecurity enthusiast and pentesting learner, building in public. Here, I document my journey with detailed notes, commands, screenshots, and key takeaways. All walkthroughs are spoiler-conscious to avoid ruining the challenge for others.
+
+## About Me
+- **Cybersecurity enthusiast** | **Pentesting learner** | **Building in public**
+
+## Social Links
+- Follow me on [X](https://x.com/Aby_x0x0)
+- Follow me on [LinkedIn](https://www.linkedin.com/in/arnab00)
+- Follow me on [TryHackMe](https://tryhackme.com/p/Abyx0x0)
+
+## PicoCTF stats
+- <placeholder>
+
+*All walkthroughs are spoiler-conscious*
+
